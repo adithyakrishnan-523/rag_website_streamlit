@@ -1,0 +1,7 @@
+langchain_community
+langchain-tavily
+langchain-groq
+langchain_huggingface
+langchain_chroma
+streamlit
+langgraph
