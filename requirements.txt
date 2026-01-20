@@ -4,4 +4,5 @@ langchain-groq
 langchain_huggingface
 langchain_chroma
 streamlit
+pypdf
 langgraph
